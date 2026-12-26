@@ -1,0 +1,29 @@
+{
+  "id": "superai-15",
+  "slug": "aitown-rpg",
+  "name_en": "SuperAI AI-Town Sandbox",
+  "name_zh": "SuperAI 幻境剧场",
+  "version": "1.0.0",
+  "category": "developer-rpa",
+  "execution_mode": "hybrid",
+  "compat": [
+    "superai",
+    "mcp",
+    "dsh"
+  ],
+  "license": "MIT",
+  "intent_tags": [
+    "multi-agent",
+    "simulation",
+    "rpg",
+    "sandbox",
+    "storytelling",
+    "多智能体",
+    "沙盒推演",
+    "剧情剧场"
+  ],
+  "summary_en": "Interactive multi-agent virtual world sandbox where autonomous characters converse, remember events, and evolve stories.",
+  "summary_zh": "多智能体自主交互虚拟沙盒剧场，角色拥有持久记忆与社交演化能力，支持剧本推演。",
+  "homepage": "https://superai.fan/plugins/aitown-rpg",
+  "zero_trust_verified": true
+}
